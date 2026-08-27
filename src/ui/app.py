@@ -32,11 +32,30 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+
+@app.middleware("http")
+async def normalize_vercel_paths(request, call_next):
+    """Normalizes path for Vercel serverless execution."""
+    path = request.scope.get("path", "")
+    for prefix in ["/api/index.py", "/api/index"]:
+        if path == prefix or path == f"{prefix}/":
+            request.scope["path"] = "/"
+            break
+        elif path.startswith(f"{prefix}/"):
+            subpath = path[len(prefix):]
+            request.scope["path"] = subpath if subpath.startswith("/") else f"/{subpath}"
+            break
+    return await call_next(request)
+
+
 parser = ResumeParser()
 SAMPLE_DIR = Path(__file__).parent.parent.parent / "sample_resumes"
 
 
 @app.get("/", response_class=HTMLResponse)
+@app.get("/api", response_class=HTMLResponse)
+@app.get("/api/index", response_class=HTMLResponse)
+@app.get("/api/index.py", response_class=HTMLResponse)
 async def serve_ui():
     """Serves the minimalist high-contrast dark parser with direct JSON output."""
     html_content = """<!DOCTYPE html>
@@ -598,6 +617,8 @@ function downloadJSON() {
 
 
 @app.get("/docs", response_class=HTMLResponse)
+@app.get("/api/docs", response_class=HTMLResponse)
+@app.get("/api/index.py/docs", response_class=HTMLResponse)
 async def serve_docs():
     """Serves the interactive dark minimalist API documentation matching the app aesthetic."""
     html_docs = """<!DOCTYPE html>
