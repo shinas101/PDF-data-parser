@@ -13,11 +13,14 @@ A high-precision, production-grade **Resume Information Extraction System** buil
 
 ## 📸 Screenshots
 
-### 1. Minimalist Dark Web Parser UI
-![Resume Parser Web UI](docs/images/app_ui.png)
+### 1. Modern Minimalist Upload Interface
+![Resume Parser Home UI](docs/images/app_home.png)
 
-### 2. Interactive API Documentation
-![Resume Parser API Documentation](docs/images/api_docs.png)
+### 2. Instant Structured JSON Output
+![Extracted JSON Results](docs/images/json_output.png)
+
+### 3. Interactive API Documentation
+![API Documentation](docs/images/api_documentation.png)
 
 ---
 
