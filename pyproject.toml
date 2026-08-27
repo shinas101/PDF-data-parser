@@ -1,9 +1,21 @@
-[tool.vercel]
-entrypoint = "src.ui.app:app"
-
 [project]
 name = "resume-information-extraction-system"
 version = "1.1.0"
 description = "Deterministic non-LLM rule-based Resume Information Extraction engine"
 readme = "README.md"
 requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.28.0",
+    "python-multipart>=0.0.9",
+    "jinja2>=3.1.3",
+    "pydantic>=2.0.0",
+    "pdfplumber>=0.10.0",
+    "pypdf>=3.17.0",
+    "python-docx>=1.1.0",
+    "spacy>=3.7.0",
+    "nltk>=3.8.1",
+    "pillow>=10.0.0",
+    "numpy>=1.24.0",
+    "rich>=13.7.0"
+]
