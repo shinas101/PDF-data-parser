@@ -1,0 +1,9 @@
+[tool.vercel]
+entrypoint = "src.ui.app:app"
+
+[project]
+name = "resume-information-extraction-system"
+version = "1.1.0"
+description = "Deterministic non-LLM rule-based Resume Information Extraction engine"
+readme = "README.md"
+requires-python = ">=3.10"

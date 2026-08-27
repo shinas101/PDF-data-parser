@@ -13,6 +13,7 @@ from rich.panel import Panel
 from rich.syntax import Syntax
 
 from src.parser import ResumeParser
+from src.ui.app import app  # Top-level FastAPI application export for serverless deployments (e.g. Vercel)
 
 console = Console()
 
