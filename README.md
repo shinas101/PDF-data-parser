@@ -2,12 +2,22 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Tests: Pytest](https://img.shields.io/badge/tests-23%20passed-brightgreen.svg)](https://docs.pytest.org/)
+[![Tests: Pytest](https://img.shields.io/badge/tests-27%20passed-brightgreen.svg)](https://docs.pytest.org/)
 [![Non-LLM: Strict Rule-Based](https://img.shields.io/badge/NLP-Deterministic%20Non--LLM-green.svg)]()
 
-A high-precision, production-grade **Resume Information Extraction System** built in Python. It parses resumes in both **PDF** and **DOCX** formats and extracts structured candidate data into a validated JSON format using deterministic rule-based NLP, regular expressions, lexical ontologies, and heuristic section segmenters.
+A high-precision, production-grade **Resume Information Extraction System** built in Python. It parses resumes in both **PDF** (digital & scanned) and **DOCX** formats and extracts structured candidate data into a validated JSON format using deterministic rule-based NLP, regular expressions, lexical ontologies, and heuristic section segmenters.
 
 > **Zero External LLM Dependencies**: In strict compliance with the assignment guidelines, this system **does not** send any data to external Generative AI or LLM services (e.g., OpenAI, ChatGPT, Gemini, Claude). All parsing, extraction, and validation execute completely locally and deterministically.
+
+---
+
+## 📸 Screenshots
+
+### 1. Minimalist Dark Web Parser UI
+![Resume Parser Web UI](docs/images/app_ui.png)
+
+### 2. Interactive API Documentation
+![Resume Parser API Documentation](docs/images/api_docs.png)
 
 ---
 
@@ -209,13 +219,13 @@ Open your browser at **`http://localhost:8000`** to:
 
 ## 🧪 Running Automated Tests
 
-Run the complete test suite containing 23 unit and integration tests:
+Run the complete test suite containing 27 unit and integration tests:
 
 ```bash
 python3 -m pytest
 ```
 
-All 23 tests validate:
+All 27 tests validate:
 - Name extraction heuristics, prefix parsing, and entity exclusion.
 - Contact extraction (Email RFC validation, US/UK/Indian phone formats, social handles).
 - Special symbol skill recognition (`C++`, `C#`, `.NET`, `Node.js`, `CI/CD`) and categorization.
