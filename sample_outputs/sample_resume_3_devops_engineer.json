@@ -1,0 +1,138 @@
+{
+  "name": "David K Miller",
+  "email": "david.miller@cloudops.net",
+  "phone": "+44 7911 123456",
+  "skills": [
+    "Ansible",
+    "ArgoCD",
+    "AWS",
+    "Azure",
+    "Bash",
+    "CI/CD",
+    "Datadog",
+    "DevOps",
+    "Docker",
+    "ELK Stack",
+    "GCP",
+    "GitHub",
+    "GitLab",
+    "GitLab CI",
+    "GitLab CI/CD",
+    "Go",
+    "Golang",
+    "Google Cloud",
+    "Google Cloud Platform",
+    "Grafana",
+    "Helm",
+    "IaC",
+    "Infrastructure as Code",
+    "Jenkins",
+    "Kubernetes",
+    "Linux",
+    "Microservices",
+    "Prometheus",
+    "Python",
+    "Shell",
+    "SQL",
+    "Terraform",
+    "Ubuntu"
+  ],
+  "education": [
+    {
+      "degree": "B.S.",
+      "institution": "University Of London",
+      "field_of_study": "Information Technology",
+      "start_year": "2016",
+      "end_year": "2020",
+      "gpa_or_score": null,
+      "raw_text": "B.S. in Information Technology  |  University of London  (2016 - 2020)  —  First Class Honours"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Cloud Architect",
+      "company": "CloudNova Global",
+      "location": "London, UK",
+      "start_date": "Feb 2021",
+      "end_date": "Present",
+      "is_current": true,
+      "responsibilities": [
+        "Senior Cloud Architect at CloudNova Global (London, UK) — Feb 2021 - Present Managed multi-region Kubernetes clusters across AWS and Azure supporting 50+ microservices. Automated zero-downtime canary deployment pipelines with GitLab CI and ArgoCD. Reduced monthly cloud infrastructure expenditures by 28% through autoscaling optimization."
+      ],
+      "raw_text": "Senior Cloud Architect at CloudNova Global (London, UK)  —  Feb 2021 - Present\nManaged multi-region Kubernetes clusters across AWS and Azure supporting 50+ microservices.\nAutomated zero-downtime canary deployment pipelines with GitLab CI and ArgoCD.\nReduced monthly cloud infrastructure expenditures by 28% through autoscaling optimization."
+    },
+    {
+      "title": "Systems Administrator",
+      "company": "Datasync Corp",
+      "location": "Manchester, UK",
+      "start_date": "Jul 2020",
+      "end_date": "Jan 2021",
+      "is_current": false,
+      "responsibilities": [
+        "Systems Administrator at Datasync Corp (Manchester, UK) — Jul 2020 - Jan 2021 Maintained Linux server fleets and configured automated daily backups with Ansible. Set up Prometheus and Grafana alerts for server health metrics."
+      ],
+      "raw_text": "Systems Administrator at Datasync Corp (Manchester, UK)  —  Jul 2020 - Jan 2021\nMaintained Linux server fleets and configured automated daily backups with Ansible.\nSet up Prometheus and Grafana alerts for server health metrics."
+    }
+  ],
+  "linkedin": "https://linkedin.com/in/david-miller-cloud",
+  "github": "https://github.com/davidkmiller",
+  "portfolio_urls": [],
+  "categorized_skills": {
+    "programming_languages": [
+      "Python",
+      "Golang",
+      "Shell",
+      "Bash",
+      "SQL",
+      "Go"
+    ],
+    "cloud_and_devops": [
+      "Infrastructure as Code",
+      "Google Cloud Platform",
+      "Microservices",
+      "Google Cloud",
+      "GitLab CI/CD",
+      "Kubernetes",
+      "Prometheus",
+      "Terraform",
+      "GitLab CI",
+      "ELK Stack",
+      "Ansible",
+      "Jenkins",
+      "Grafana",
+      "Datadog",
+      "Docker",
+      "ArgoCD",
+      "Ubuntu",
+      "DevOps",
+      "Azure",
+      "Linux",
+      "CI/CD",
+      "Helm",
+      "AWS",
+      "GCP",
+      "IaC"
+    ],
+    "tools_and_methodologies": [
+      "GitHub",
+      "GitLab"
+    ]
+  },
+  "metadata": {
+    "format": "DOCX",
+    "engine": "python-docx",
+    "paragraph_count": 19,
+    "table_count": 0,
+    "file_name": "sample_resume_3_devops_engineer.docx",
+    "extracted_sections": [
+      "header",
+      "summary",
+      "skills",
+      "experience",
+      "education"
+    ],
+    "total_skills_detected": 33,
+    "total_education_entries": 1,
+    "total_experience_entries": 2
+  }
+}

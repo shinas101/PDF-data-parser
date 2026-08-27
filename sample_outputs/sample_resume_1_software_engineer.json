@@ -1,0 +1,152 @@
+{
+  "name": "Aarav Sharma",
+  "email": "aarav.sharma@example.com",
+  "phone": "+91 9876543210",
+  "skills": [
+    "Agile",
+    "AWS",
+    "C",
+    "C++",
+    "CI/CD",
+    "CSS",
+    "CSS3",
+    "Django",
+    "Docker",
+    "EC2",
+    "Express",
+    "Express.js",
+    "FastAPI",
+    "Git",
+    "GitHub",
+    "GitHub Actions",
+    "HTML5",
+    "JavaScript",
+    "Jira",
+    "Kubernetes",
+    "Microservices",
+    "MongoDB",
+    "Node.js",
+    "PostgreSQL",
+    "PyTest",
+    "Python",
+    "RDS",
+    "React",
+    "Redis",
+    "Redux",
+    "Redux Toolkit",
+    "REST",
+    "S3",
+    "SQL",
+    "Tailwind CSS",
+    "TypeScript",
+    "Unit Testing",
+    "WebSockets"
+  ],
+  "education": [
+    {
+      "degree": "B.Tech",
+      "institution": "Institute Of Technology",
+      "field_of_study": "Computer Science And Engineering",
+      "start_year": "2018",
+      "end_year": "2022",
+      "gpa_or_score": "8.9/10",
+      "raw_text": "B.Tech in Computer Science and Engineering  |  ABC Institute of Technology  (2018 - 2022)  —  CGPA: 8.9/10"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Software Engineer",
+      "company": "TechCorp Solutions",
+      "location": "Bangalore, India",
+      "start_date": "Jan 2023",
+      "end_date": "Present",
+      "is_current": true,
+      "responsibilities": [
+        "Senior Software Engineer at TechCorp Solutions (Bangalore, India) — Jan 2023 - Present Architected and deployed asynchronous microservices handling 10M+ daily API requests with 99.99% uptime. Engineered real-time notification engine with Redis Pub/Sub and WebSockets, cutting latency by 45%. Mentored a team of 6 junior engineers and established automated CI/CD deployment pipelines on AWS."
+      ],
+      "raw_text": "Senior Software Engineer at TechCorp Solutions (Bangalore, India)  —  Jan 2023 - Present\nArchitected and deployed asynchronous microservices handling 10M+ daily API requests with 99.99% uptime.\nEngineered real-time notification engine with Redis Pub/Sub and WebSockets, cutting latency by 45%.\nMentored a team of 6 junior engineers and established automated CI/CD deployment pipelines on AWS."
+    },
+    {
+      "title": "Software Developer",
+      "company": "Nexa Software",
+      "location": "Hyderabad, India",
+      "start_date": "Jun 2022",
+      "end_date": "Dec 2022",
+      "is_current": false,
+      "responsibilities": [
+        "Software Developer at Nexa Software (Hyderabad, India) — Jun 2022 - Dec 2022 Built responsive single-page web applications using React and TypeScript integrated with Django REST framework. Optimized database queries and added Redis caching, improving response times by 35%."
+      ],
+      "raw_text": "Software Developer at Nexa Software (Hyderabad, India)  —  Jun 2022 - Dec 2022\nBuilt responsive single-page web applications using React and TypeScript integrated with Django REST framework.\nOptimized database queries and added Redis caching, improving response times by 35%."
+    }
+  ],
+  "linkedin": "https://linkedin.com/in/aarav-sharma-dev",
+  "github": "https://github.com/aaravsharma",
+  "portfolio_urls": [],
+  "categorized_skills": {
+    "programming_languages": [
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "HTML5",
+      "CSS3",
+      "C++",
+      "SQL",
+      "CSS",
+      "C"
+    ],
+    "frameworks_and_libraries": [
+      "Redux Toolkit",
+      "Tailwind CSS",
+      "Express.js",
+      "WebSockets",
+      "Node.js",
+      "Express",
+      "FastAPI",
+      "Django",
+      "React",
+      "Redux",
+      "REST"
+    ],
+    "cloud_and_devops": [
+      "GitHub Actions",
+      "Microservices",
+      "Kubernetes",
+      "Docker",
+      "CI/CD",
+      "AWS",
+      "EC2",
+      "RDS",
+      "S3"
+    ],
+    "databases_and_storage": [
+      "PostgreSQL",
+      "MongoDB",
+      "Redis"
+    ],
+    "tools_and_methodologies": [
+      "Unit Testing",
+      "GitHub",
+      "PyTest",
+      "Agile",
+      "Jira",
+      "Git"
+    ]
+  },
+  "metadata": {
+    "format": "DOCX",
+    "engine": "python-docx",
+    "paragraph_count": 19,
+    "table_count": 0,
+    "file_name": "sample_resume_1_software_engineer.docx",
+    "extracted_sections": [
+      "header",
+      "summary",
+      "skills",
+      "experience",
+      "education"
+    ],
+    "total_skills_detected": 38,
+    "total_education_entries": 1,
+    "total_experience_entries": 2
+  }
+}

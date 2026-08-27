@@ -1,0 +1,149 @@
+{
+  "name": "Elena Rostova",
+  "email": "elena.rostova@datascience.io",
+  "phone": "+1 555 234 5678",
+  "skills": [
+    "Airflow",
+    "Apache",
+    "Apache Kafka",
+    "Apache Spark",
+    "AWS",
+    "Computer Vision",
+    "Data Engineering",
+    "Data Science",
+    "Deep Learning",
+    "Docker",
+    "Git",
+    "GitHub",
+    "Hugging Face",
+    "Kafka",
+    "Machine Learning",
+    "Matplotlib",
+    "MLflow",
+    "Natural Language Processing",
+    "NLP",
+    "NLTK",
+    "NumPy",
+    "OpenCV",
+    "Pandas",
+    "PySpark",
+    "PyTest",
+    "PyTorch",
+    "Scikit-Learn",
+    "Seaborn",
+    "spaCy",
+    "SQL",
+    "Tableau",
+    "TensorFlow",
+    "Transformers"
+  ],
+  "education": [
+    {
+      "degree": "M.S.",
+      "institution": "Stanford University",
+      "field_of_study": "Data Science",
+      "start_year": "2021",
+      "end_year": "2023",
+      "gpa_or_score": "3.9/4.0",
+      "raw_text": "M.S. in Data Science  |  Stanford University  (2021 - 2023)  —  GPA: 3.9/4.0"
+    },
+    {
+      "degree": "B.S.",
+      "institution": "University Of California Berkeley",
+      "field_of_study": null,
+      "start_year": "2017",
+      "end_year": "2021",
+      "gpa_or_score": "3.85/4.0",
+      "raw_text": "B.S. in Mathematics  |  University of California Berkeley  (2017 - 2021)  —  GPA: 3.85/4.0"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Lead Data Scientist",
+      "company": "DeepScale AI",
+      "location": "San Francisco, CA",
+      "start_date": "Aug 2023",
+      "end_date": "Present",
+      "is_current": true,
+      "responsibilities": [
+        "Lead Data Scientist at DeepScale AI (San Francisco, CA) — Aug 2023 - Present Led design and production deployment of transformer-based NLP classification models with 94.2% F1-score. Built end-to-end data pipeline processing 500GB daily unstructured telemetry data using PySpark and MLflow. Supervised model monitoring and automated retraining pipelines on AWS Sagemaker."
+      ],
+      "raw_text": "Lead Data Scientist at DeepScale AI (San Francisco, CA)  —  Aug 2023 - Present\nLed design and production deployment of transformer-based NLP classification models with 94.2% F1-score.\nBuilt end-to-end data pipeline processing 500GB daily unstructured telemetry data using PySpark and MLflow.\nSupervised model monitoring and automated retraining pipelines on AWS Sagemaker."
+    },
+    {
+      "title": "Machine Learning Engineer Intern",
+      "company": "BioHealth Analytics",
+      "location": "Boston, MA",
+      "start_date": "May 2022",
+      "end_date": "Aug 2022",
+      "is_current": false,
+      "responsibilities": [
+        "Machine Learning Engineer Intern at BioHealth Analytics (Boston, MA) — May 2022 - Aug 2022 Developed computer vision convolutional neural networks for medical imaging anomaly detection. Published research findings in clinical informatics symposium."
+      ],
+      "raw_text": "Machine Learning Engineer Intern at BioHealth Analytics (Boston, MA)  —  May 2022 - Aug 2022\nDeveloped computer vision convolutional neural networks for medical imaging anomaly detection.\nPublished research findings in clinical informatics symposium."
+    }
+  ],
+  "linkedin": "https://linkedin.com/in/elena-rostova-ai",
+  "github": "https://github.com/erostova",
+  "portfolio_urls": [],
+  "categorized_skills": {
+    "programming_languages": [
+      "SQL"
+    ],
+    "cloud_and_devops": [
+      "Docker",
+      "Apache",
+      "AWS"
+    ],
+    "ai_ml_data_science": [
+      "Natural Language Processing",
+      "Machine Learning",
+      "Data Engineering",
+      "Computer Vision",
+      "Deep Learning",
+      "Data Science",
+      "Scikit-Learn",
+      "Hugging Face",
+      "Transformers",
+      "Apache Spark",
+      "Apache Kafka",
+      "TensorFlow",
+      "Matplotlib",
+      "PyTorch",
+      "PySpark",
+      "Airflow",
+      "Tableau",
+      "Seaborn",
+      "Pandas",
+      "OpenCV",
+      "MLflow",
+      "NumPy",
+      "spaCy",
+      "Kafka",
+      "NLTK",
+      "NLP"
+    ],
+    "tools_and_methodologies": [
+      "GitHub",
+      "PyTest",
+      "Git"
+    ]
+  },
+  "metadata": {
+    "format": "DOCX",
+    "engine": "python-docx",
+    "paragraph_count": 20,
+    "table_count": 0,
+    "file_name": "sample_resume_2_data_scientist.docx",
+    "extracted_sections": [
+      "header",
+      "summary",
+      "skills",
+      "experience",
+      "education"
+    ],
+    "total_skills_detected": 33,
+    "total_education_entries": 2,
+    "total_experience_entries": 2
+  }
+}

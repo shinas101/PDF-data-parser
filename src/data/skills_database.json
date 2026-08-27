@@ -1,0 +1,61 @@
+{
+  "programming_languages": [
+    "Python", "Java", "JavaScript", "TypeScript", "C", "C++", "C#", "Go", "Golang", "Rust",
+    "Ruby", "PHP", "Swift", "Kotlin", "Dart", "Scala", "R", "Julia", "MATLAB", "Perl",
+    "Haskell", "Elixir", "Clojure", "Erlang", "Shell", "Bash", "PowerShell", "SQL", "PL/SQL",
+    "T-SQL", "HTML", "HTML5", "CSS", "CSS3", "Sass", "SCSS", "Less", "Solidity", "Assembly"
+  ],
+  "frameworks_and_libraries": [
+    "React", "React.js", "React Native", "Angular", "AngularJS", "Vue", "Vue.js", "Next.js",
+    "Nuxt.js", "Svelte", "SvelteKit", "Node.js", "Express", "Express.js", "NestJS", "FastAPI",
+    "Django", "Flask", "Pyramid", "Tornado", "Spring", "Spring Boot", "Hibernate", "ASP.NET",
+    ".NET", ".NET Core", "Entity Framework", "Ruby on Rails", "Laravel", "Symfony", "CodeIgniter",
+    "GraphQL", "Apollo GraphQL", "REST", "RESTful API", "gRPC", "WebSockets", "Socket.io",
+    "Redux", "Redux Toolkit", "MobX", "Zustand", "Tailwind CSS", "Bootstrap", "Material-UI",
+    "MUI", "Chakra UI", "Shadcn UI", "Ant Design", "Styled Components", "Webpack", "Vite",
+    "Babel", "Rollup", "Parcel", "jQuery", "Bootstrap 5", "Electron"
+  ],
+  "cloud_and_devops": [
+    "AWS", "Amazon Web Services", "EC2", "S3", "Lambda", "ECS", "EKS", "RDS", "DynamoDB",
+    "CloudFormation", "CloudFront", "Route 53", "SQS", "SNS", "Azure", "Azure DevOps",
+    "Google Cloud", "Google Cloud Platform", "GCP", "BigQuery", "Docker", "Kubernetes", "K8s",
+    "Terraform", "Ansible", "Puppet", "Chef", "Jenkins", "GitHub Actions", "GitLab CI",
+    "GitLab CI/CD", "CircleCI", "Travis CI", "ArgoCD", "Helm", "Prometheus", "Grafana",
+    "ELK Stack", "Elasticsearch", "Logstash", "Kibana", "Datadog", "New Relic", "Splunk",
+    "Linux", "Ubuntu", "CentOS", "Debian", "RedHat", "Nginx", "Apache", "Caddy", "Traefik",
+    "Serverless", "Microservices", "CI/CD", "DevOps", "Infrastructure as Code", "IaC"
+  ],
+  "databases_and_storage": [
+    "PostgreSQL", "Postgres", "MySQL", "MariaDB", "SQLite", "Oracle", "Oracle DB", "MSSQL",
+    "Microsoft SQL Server", "MongoDB", "Redis", "Cassandra", "Apache Cassandra", "CouchDB",
+    "Couchbase", "DynamoDB", "Firebase", "Firestore", "Supabase", "Neo4j", "Elasticsearch",
+    "OpenSearch", "Snowflake", "Amazon Redshift", "BigQuery", "ClickHouse", "Pinecone",
+    "Milvus", "ChromaDB", "Weaviate", "Qdrant", "HBase", "Memcached"
+  ],
+  "ai_ml_data_science": [
+    "Machine Learning", "Deep Learning", "Artificial Intelligence", "Natural Language Processing",
+    "NLP", "Computer Vision", "Reinforcement Learning", "Data Science", "Data Analysis",
+    "Data Engineering", "PyTorch", "TensorFlow", "Keras", "Scikit-Learn", "sklearn", "XGBoost",
+    "LightGBM", "CatBoost", "Pandas", "NumPy", "SciPy", "OpenCV", "spaCy", "NLTK", "Gensim",
+    "Hugging Face", "Transformers", "BERT", "GPT", "LLMs", "Large Language Models", "LangChain",
+    "LlamaIndex", "RAG", "Retrieval Augmented Generation", "Prompt Engineering", "Fine-tuning",
+    "PySpark", "Apache Spark", "Hadoop", "Apache Kafka", "Kafka", "Apache Airflow", "Airflow",
+    "dbt", "Tableau", "Power BI", "Matplotlib", "Seaborn", "Plotly", "D3.js", "MLflow",
+    "Weights & Biases", "Wandb", "Feature Engineering", "Model Deployment", "ONNX", "TensorRT"
+  ],
+  "tools_and_methodologies": [
+    "Git", "GitHub", "GitLab", "Bitbucket", "SVN", "Jira", "Confluence", "Trello", "Asana",
+    "Postman", "Swagger", "OpenAPI", "Insomnia", "Figma", "Adobe XD", "VS Code", "IntelliJ IDEA",
+    "PyCharm", "Vim", "Neovim", "Agile", "Scrum", "Kanban", "Waterfall", "TDD",
+    "Test Driven Development", "BDD", "Unit Testing", "Integration Testing", "End-to-End Testing",
+    "E2E Testing", "PyTest", "Jest", "Mocha", "Chai", "Cypress", "Playwright", "Selenium",
+    "JUnit", "Mockito", "Clean Architecture", "Design Patterns", "Object-Oriented Programming",
+    "OOP", "Functional Programming", "Data Structures", "Algorithms", "System Design"
+  ],
+  "soft_skills": [
+    "Leadership", "Team Leadership", "Project Management", "Communication", "Teamwork",
+    "Collaboration", "Problem Solving", "Critical Thinking", "Analytical Skills", "Mentoring",
+    "Time Management", "Adaptability", "Conflict Resolution", "Public Speaking",
+    "Cross-functional Collaboration", "Stakeholder Management", "Negotiation", "Creative Thinking"
+  ]
+}
