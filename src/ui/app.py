@@ -32,40 +32,11 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-
-@app.middleware("http")
-async def normalize_vercel_paths(request, call_next):
-    """Normalizes path for Vercel serverless execution."""
-    matched_path = (
-        request.headers.get("x-matched-path")
-        or request.headers.get("x-forwarded-uri")
-        or request.headers.get("x-invoke-path")
-    )
-    if matched_path:
-        path = matched_path.split("?")[0]
-        request.scope["path"] = path
-    else:
-        path = request.scope.get("path", "")
-
-    for prefix in ["/api/index.py", "/api/index"]:
-        if path == prefix or path == f"{prefix}/":
-            request.scope["path"] = "/"
-            break
-        elif path.startswith(f"{prefix}/"):
-            subpath = path[len(prefix):]
-            request.scope["path"] = subpath if subpath.startswith("/") else f"/{subpath}"
-            break
-    return await call_next(request)
-
-
 parser = ResumeParser()
 SAMPLE_DIR = Path(__file__).parent.parent.parent / "sample_resumes"
 
 
 @app.get("/", response_class=HTMLResponse)
-@app.get("/api", response_class=HTMLResponse)
-@app.get("/api/index", response_class=HTMLResponse)
-@app.get("/api/index.py", response_class=HTMLResponse)
 async def serve_ui():
     """Serves the minimalist high-contrast dark parser with direct JSON output."""
     html_content = """<!DOCTYPE html>
@@ -627,8 +598,6 @@ function downloadJSON() {
 
 
 @app.get("/docs", response_class=HTMLResponse)
-@app.get("/api/docs", response_class=HTMLResponse)
-@app.get("/api/index.py/docs", response_class=HTMLResponse)
 async def serve_docs():
     """Serves the interactive dark minimalist API documentation matching the app aesthetic."""
     html_docs = """<!DOCTYPE html>
@@ -908,11 +877,6 @@ async def serve_docs():
 
 
 @app.post("/api/extract", response_model=ResumeData)
-@app.post("/extract", response_model=ResumeData)
-@app.post("/api/index.py/api/extract", response_model=ResumeData)
-@app.post("/api/index.py/extract", response_model=ResumeData)
-@app.post("/api/index/api/extract", response_model=ResumeData)
-@app.post("/api/index/extract", response_model=ResumeData)
 async def extract_resume(file: UploadFile = File(...)):
     """Uploads and parses a PDF or DOCX resume file."""
     ext = Path(file.filename).suffix.lower()
@@ -933,11 +897,6 @@ async def extract_resume(file: UploadFile = File(...)):
 
 
 @app.post("/api/extract/summary")
-@app.post("/extract/summary")
-@app.post("/api/index.py/api/extract/summary")
-@app.post("/api/index.py/extract/summary")
-@app.post("/api/index/api/extract/summary")
-@app.post("/api/index/extract/summary")
 async def extract_resume_summary(file: UploadFile = File(...)):
     """Uploads and parses resume, returning aggregated profile summary dictionary."""
     ext = Path(file.filename).suffix.lower()
@@ -957,11 +916,6 @@ async def extract_resume_summary(file: UploadFile = File(...)):
 
 
 @app.get("/api/samples")
-@app.get("/samples")
-@app.get("/api/index.py/api/samples")
-@app.get("/api/index.py/samples")
-@app.get("/api/index/api/samples")
-@app.get("/api/index/samples")
 async def list_samples():
     """Lists available preloaded sample resumes."""
     if not SAMPLE_DIR.exists():
@@ -971,11 +925,6 @@ async def list_samples():
 
 
 @app.get("/api/samples/{sample_name}")
-@app.get("/samples/{sample_name}")
-@app.get("/api/index.py/api/samples/{sample_name}")
-@app.get("/api/index.py/samples/{sample_name}")
-@app.get("/api/index/api/samples/{sample_name}")
-@app.get("/api/index/samples/{sample_name}")
 async def parse_sample(sample_name: str, format: Optional[str] = None):
     """Parses a preloaded sample resume."""
     sample_path = SAMPLE_DIR / sample_name
