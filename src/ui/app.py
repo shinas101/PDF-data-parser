@@ -36,7 +36,17 @@ app.add_middleware(
 @app.middleware("http")
 async def normalize_vercel_paths(request, call_next):
     """Normalizes path for Vercel serverless execution."""
-    path = request.scope.get("path", "")
+    matched_path = (
+        request.headers.get("x-matched-path")
+        or request.headers.get("x-forwarded-uri")
+        or request.headers.get("x-invoke-path")
+    )
+    if matched_path:
+        path = matched_path.split("?")[0]
+        request.scope["path"] = path
+    else:
+        path = request.scope.get("path", "")
+
     for prefix in ["/api/index.py", "/api/index"]:
         if path == prefix or path == f"{prefix}/":
             request.scope["path"] = "/"
@@ -898,6 +908,11 @@ async def serve_docs():
 
 
 @app.post("/api/extract", response_model=ResumeData)
+@app.post("/extract", response_model=ResumeData)
+@app.post("/api/index.py/api/extract", response_model=ResumeData)
+@app.post("/api/index.py/extract", response_model=ResumeData)
+@app.post("/api/index/api/extract", response_model=ResumeData)
+@app.post("/api/index/extract", response_model=ResumeData)
 async def extract_resume(file: UploadFile = File(...)):
     """Uploads and parses a PDF or DOCX resume file."""
     ext = Path(file.filename).suffix.lower()
@@ -918,6 +933,11 @@ async def extract_resume(file: UploadFile = File(...)):
 
 
 @app.post("/api/extract/summary")
+@app.post("/extract/summary")
+@app.post("/api/index.py/api/extract/summary")
+@app.post("/api/index.py/extract/summary")
+@app.post("/api/index/api/extract/summary")
+@app.post("/api/index/extract/summary")
 async def extract_resume_summary(file: UploadFile = File(...)):
     """Uploads and parses resume, returning aggregated profile summary dictionary."""
     ext = Path(file.filename).suffix.lower()
@@ -937,6 +957,11 @@ async def extract_resume_summary(file: UploadFile = File(...)):
 
 
 @app.get("/api/samples")
+@app.get("/samples")
+@app.get("/api/index.py/api/samples")
+@app.get("/api/index.py/samples")
+@app.get("/api/index/api/samples")
+@app.get("/api/index/samples")
 async def list_samples():
     """Lists available preloaded sample resumes."""
     if not SAMPLE_DIR.exists():
@@ -946,6 +971,11 @@ async def list_samples():
 
 
 @app.get("/api/samples/{sample_name}")
+@app.get("/samples/{sample_name}")
+@app.get("/api/index.py/api/samples/{sample_name}")
+@app.get("/api/index.py/samples/{sample_name}")
+@app.get("/api/index/api/samples/{sample_name}")
+@app.get("/api/index/samples/{sample_name}")
 async def parse_sample(sample_name: str, format: Optional[str] = None):
     """Parses a preloaded sample resume."""
     sample_path = SAMPLE_DIR / sample_name
