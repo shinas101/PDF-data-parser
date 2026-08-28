@@ -7,7 +7,7 @@
 
 A high-precision, production-grade **Resume Information Extraction System** built in Python. It parses resumes in both **PDF** (digital & scanned) and **DOCX** formats and extracts structured candidate data into a validated JSON format using deterministic rule-based NLP, regular expressions, lexical ontologies, and heuristic section segmenters.
 
-> **Zero External LLM Dependencies**: In strict compliance with the assignment guidelines, this system **does not** send any data to external Generative AI or LLM services (e.g., OpenAI, ChatGPT, Gemini, Claude). All parsing, extraction, and validation execute completely locally and deterministically.
+
 
 ---
 
